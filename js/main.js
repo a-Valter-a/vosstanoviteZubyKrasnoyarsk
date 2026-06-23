@@ -60,7 +60,7 @@
 
   /* ——— Cookie banner ——— */
   const cookie = $("#cookie");
-  const COOKIE_KEY = "cookie_ok_barnaul";
+  const COOKIE_KEY = "cookie_ok_krasnoyarsk";
 
   if (cookie && localStorage.getItem(COOKIE_KEY)) {
     cookie.classList.add("is-hidden");
